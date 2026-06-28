@@ -1,0 +1,6 @@
+{
+  "name": "AirControl",
+  "description": "An interactive real-time hand gesture detection workspace using MediaPipe and React, transforming hand gestures into custom browser navigation controls and rich feedback widgets.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

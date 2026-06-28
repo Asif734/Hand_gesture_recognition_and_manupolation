@@ -1,0 +1,42 @@
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environment
+.env
+.env.*
+!.env.example
+instance/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# MediaPipe/model artifacts
+*.tflite
+*.pbtxt
+*.onnx
+
+# Logs
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
